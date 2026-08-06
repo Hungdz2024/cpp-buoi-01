@@ -8,6 +8,6 @@ int main() {
     getline(cin, name);
     cout << "Nhap lop hoc: ";
     getline(cin, student_class);
-    cout << "Xin chao, " << name << ", " << student_class << "." << endl;
+    cout << "Xin chao, " << name << ", " << student_class << "!" << endl;
     return 0;
 }
